@@ -37,7 +37,7 @@ There are three deadlines serving as milestones for the project:
 The player navigates the map, fights with villagers (or avoids them) and completes map goals, different for each map:
 
  - The player controls a swamp nymph on closed, top-down maps.
- - The player character can move around the location, hide in water, swamp and bushes, use  and attack the villagers.
+ - The player character can move around the location, hide in water, swamp and bushes, interact with items, and attack the villagers.
  - Each map contains:
    - A number of villagers doing their stuff - patrolling, working, sleeping, etc.
    - Interactable places, like water or bushes where the player character can hide.
@@ -55,6 +55,6 @@ The player navigates the map, fights with villagers (or avoids them) and complet
 _TODO_
 
 ### References
- - Hotline Miami: https://store.steampowered.com/app/219150/Hotline_Miami/, https://www.youtube.com/watch?v=mg5s5Dq50Rg.
- - Ape Out: https://store.steampowered.com/app/447150/APE_OUT/, https://www.youtube.com/watch?v=dH6hCAK24Ok.
- - Darkwood: https://store.steampowered.com/app/3708010/Darkwood_2/, https://www.youtube.com/watch?v=CR99LP_nays.
+ - Hotline Miami: [Steam](https://store.steampowered.com/app/219150/Hotline_Miami/), [trailer](https://www.youtube.com/watch?v=mg5s5Dq50Rg).
+ - Ape Out: [Steam](https://store.steampowered.com/app/447150/APE_OUT/), [trailer](https://www.youtube.com/watch?v=dH6hCAK24Ok).
+ - Darkwood: [Steam](https://store.steampowered.com/app/3708010/Darkwood_2/), [trailer](https://www.youtube.com/watch?v=CR99LP_nays).
