@@ -21,9 +21,11 @@ The game should work on PC with a keyboard or a gamepad.
 _TODO_
 
 ### Technology
-Unity 6.4, desktop. That's it.
+
+Unity 6.4. That's it.
 
 ### Timeline
+
 There are three deadlines serving as milestones for the project:
 
  - 25.03 - project setup including technical setup, initial game design and project management setup (tasks and documents).
@@ -50,11 +52,18 @@ The player navigates the map, fights with villagers (or avoids them) and complet
    - Both the enemies and the player character die easily.
  - There are no collectibles, no points, no achievements in this game.
 
+### Mechanics
+
+[Primary mechanics](https://github.com/kawabart/Wodnik/wiki/Primary-mechanics)
+
+[Secondary mechanics](https://github.com/kawabart/Wodnik/wiki/Secondary-mechanics)
+
 ### Tutorials
 
 _TODO_
 
 ### References
+
  - Hotline Miami: [Steam](https://store.steampowered.com/app/219150/Hotline_Miami/), [trailer](https://www.youtube.com/watch?v=mg5s5Dq50Rg).
  - Ape Out: [Steam](https://store.steampowered.com/app/447150/APE_OUT/), [trailer](https://www.youtube.com/watch?v=dH6hCAK24Ok).
  - Darkwood: [Steam](https://store.steampowered.com/app/3708010/Darkwood_2/), [trailer](https://www.youtube.com/watch?v=CR99LP_nays).
