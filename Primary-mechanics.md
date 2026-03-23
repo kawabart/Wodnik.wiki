@@ -1,6 +1,9 @@
 ## Movement
 Fast and responsive top-down movement designed to support both stealth and aggressive playstyles. The player can quickly change direction and reposition during combat. Movement precision is critical due to the glass cannon nature of the game. Some abilities/attacks might require snapping to target or auto-aim, so that they can be executed quickly and reliably by the player.
 
+## Grabbing objects
+Grabbed object is floating in front of player as if controlled by telekinesis. Player can throw an object forward, let go, or destroy/kill it. It can be anything - a weapon like spear or shield, stunned or dead enemy, a wooden barrel or an old log.
+
 ## Controls
 Basic twin-stick controls: keyboard or left stick for movement, and mouse or right stick for aiming.
 
