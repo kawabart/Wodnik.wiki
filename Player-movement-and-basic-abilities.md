@@ -24,7 +24,11 @@ Doesnt do damage itself, but can push entities away - for example an enemy towar
 
 <img width="365" height="259" alt="image" src="https://github.com/user-attachments/assets/6d4e400e-95e6-4a36-be03-8b71b7325f44" />
 
-Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable ground etc.
+Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable, marshy ground etc.
+<img width="848" height="848" alt="image" src="https://github.com/user-attachments/assets/93407b5d-6a82-42cc-8f67-3d8b6789d549" />
+<img width="775" height="398" alt="image" src="https://github.com/user-attachments/assets/02bdd94c-7d89-47d1-b020-96a1af7b13fa" />
+
+
 ## Grab
 
 Applied with **right mouse button/left trigger**. Lasts as long as the button is held.
