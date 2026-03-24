@@ -33,6 +33,9 @@ From the distance, we can quickly catch someones leg and throw them to the groun
 <img width="815" height="347" alt="image" src="https://github.com/user-attachments/assets/98cd0869-31c3-4a5d-8d46-1c7b960494cb" />
 <img width="896" height="283" alt="image" src="https://github.com/user-attachments/assets/f25ce228-ad4d-44de-8d34-6f50df44aa0b" />
 
+## Weapon steal
+We can take away enemies weapon and bring it to us.
+<img width="907" height="921" alt="image" src="https://github.com/user-attachments/assets/fde40edd-6309-4300-b01b-2fe7d6e715a8" />
 
 
 # [Additional abilities](https://github.com/kawabart/Wodnik/wiki/Additional-player-abilities)
