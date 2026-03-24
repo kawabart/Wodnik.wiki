@@ -1,4 +1,54 @@
 # Enemy AI
+## Aggro states:
+### Relaxed:
+Performs basic tasks like Idle or Patrol.
+### Suspicious:
+When hears or sees something suspicious, performs states like Investigate, or looks around.
+Stuff like suspicious sounds increase aggro. While not investigating, aggro slowly falls.
+### Agitated:
+Enemy chases and attacks player, tries to get weapon or flees. If player is out of sight, checks last known position and searches around.
+
+## Enemy states:
+### Idle
+Plays idle animation.
+### Patrol
+Goes to designated point. While at point, changes to idle for x seconds, and then patrol again.
+### Investigate
+Goes to the investigated location and looks around. When sees or hears something suspicious. When reaches destination, looks around.
+
+Visual: **?** over head
+### Look around
+Character stands in place and looks around (to sides). Lasts about 5-10 s, then back to idle.
+### Shocked
+When enemy notices player and is totally unprepared for that. For example, if player hasnt been seen by anyone for around 30 seconds etc. Enemy is confused for about 1-2 seconds. This gives player a small grace period if they tried to remain hidden. Enemy is still vulnerable in this state. Kind of similar to meme sound from MGS.
+
+Visual: **!?** over head
+### Search
+Choses random point next to investigated location and quickly investigates it. Reapeats a few times. Is usually called while line of sight to player is lost.
+### Chase
+Follows player quickly if player is out of range.
+
+Visual: **!** over head
+### Windup
+When all requirements to perform an attack are met. Enemy starts playing windup animation.
+### Attack
+State that lasts one frame, when enemy casts damage.
+### Recovery
+After attack. Optional, time to get back to basic states after attack. For some enemies can be 0. 
+### Get weapon
+If an enemy is unarmed, fleeing, and theres a weapon lying on the ground close by.
+### Flee
+Runs away from player, if distanced enough looks in the direction of player. If sees player, is unarmed, and dont see weapons around.
+### Staggered
+Enemy stands, but is vulnerable to being grabbed or pushed. Lests 5 seconds.
+
+Visual: **stars** over head
+### Downed
+Enemy lies on the ground, vulnerable. Wakes up and gets up after 10 seconds.
+### Getting up
+After enemy was downed. Lasts about 1s. Enemy is still vulnerable in this state.
+### Killed
+No ai behaviour, just basic entity mechanics, like the ability to be pushed, grabbed, destroyed etc.
 
 # Vulnerability
 Players need to get creative to get a satisfying devouring kill or to grab an enemy. Thats why enemies can be grabbed or devoured only if at least one of the above is true:
