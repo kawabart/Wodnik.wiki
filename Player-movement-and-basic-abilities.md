@@ -28,6 +28,10 @@ Can be really powerfull while coupled with environmental interactions - like pus
 <img width="848" height="848" alt="image" src="https://github.com/user-attachments/assets/93407b5d-6a82-42cc-8f67-3d8b6789d549" />
 <img width="775" height="398" alt="image" src="https://github.com/user-attachments/assets/02bdd94c-7d89-47d1-b020-96a1af7b13fa" />
 
+## Leg pull
+From the distance, we can quickly catch someones leg and throw them to the ground
+<img width="815" height="347" alt="image" src="https://github.com/user-attachments/assets/98cd0869-31c3-4a5d-8d46-1c7b960494cb" />
+<img width="896" height="283" alt="image" src="https://github.com/user-attachments/assets/f25ce228-ad4d-44de-8d34-6f50df44aa0b" />
 
 ## Grab
 
@@ -39,14 +43,6 @@ Player can grab the entity (prop or a [vulnerable](https://github.com/kawabart/W
 Grab can be performed from water. Grabbed object is then destroyed/killed.
 
 Mechanicaly - theres a point in front of the player, that grabbed objects lerps to. Grabbed object should follow this points position and orientation, but with a slight delay and swaying motion.
-
-## Devour/takedown
-One shot devouring kill. Can be performed on [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy#vulnerability) enemies.
-
-<img width="417" height="421" alt="image" src="https://github.com/user-attachments/assets/d7c3fdda-c154-4eb6-8657-f6866b072806" />
-
-
-_It's basically a contextual action, with loads of different contexts - perhaps it would be easier (less edge cases, animations, inputs etc) to allow devour only on grabbed enemies. But that's also not ideal, cos what if we want to grab enemy that's attacking us, but accidentally grab a crate or dying body next to it..._
 
 # [Additional abilities](https://github.com/kawabart/Wodnik/wiki/Additional-player-abilities)
 
