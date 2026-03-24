@@ -35,7 +35,7 @@ One shot devouring kill. Can be performed on [vulnerable](https://github.com/kaw
 
 _It's basically a contextual action, with loads of different contexts - perhaps it would be easier (less edge cases, animations, inputs etc) to allow devour only on grabbed enemies. But that's also not ideal, cos what if we want to grab enemy that's attacking us, but accidentally grab a crate or dying body next to it..._
 
-# Additional abilities
+# [Additional abilities](https://github.com/kawabart/Wodnik/wiki/Additional-player-abilities)
 
 
 
