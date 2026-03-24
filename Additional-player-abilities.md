@@ -17,6 +17,14 @@ Player can grab the entity (prop or a [vulnerable](https://github.com/kawabart/W
 Grab can be performed from water. Grabbed object is then destroyed/killed.
 
 Mechanicaly - theres a point in front of the player, that grabbed objects lerps to. Grabbed object should follow this points position and orientation, but with a slight delay and swaying motion.
+
+## Grabbing weapons/tools
+_I think that there's something wrong with this image, our heroin shouldn't use human tools._
+
+<img width="440" height="696" alt="image" src="https://github.com/user-attachments/assets/0f7d8966-7ff8-42a4-ab2e-9ad2fb17cee0" />
+
+
+
 ## Dodge
 Player can dodge enemy attacks by quickly dashing in direction chosen by player.
 
