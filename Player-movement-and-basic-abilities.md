@@ -5,9 +5,14 @@ Player's basic movement is quiet and quick crawl on the ground.
 
 We can use **WSAD/left stick** to control player in any direction. Additionaly, we can use **mouse/right stick** to control direction the player is facing - similar to GTA I and II, or Hotline Miami.
 
-Player animations will use procedural animation/IK for a creepy spider-like crawl.
+Player animations will use procedural animation/IK for a creepy spider-like crawl - for now the images can be used. Animation speed should be connected to player speed.
+
+<img width="32" height="63" alt="player_walk0" src="https://github.com/user-attachments/assets/9de2c744-db09-41f4-ab8c-315f840fc57f" />
+<img width="32" height="63" alt="player_walk1" src="https://github.com/user-attachments/assets/56bf47c4-1bf7-4983-ad69-5b36fb87b41e" />
 
 This is a nightmarish superhuman crawl - player can move pretty fast this way, similar to a lizard or spider.
+
+Different terrain type affects player movement speed. While in water, character moves even faster.
 ## Dodge
 Player can dodge enemy attacks by quickly dashing in direction chosen by player.
 
