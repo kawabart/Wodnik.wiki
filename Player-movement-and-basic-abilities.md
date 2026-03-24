@@ -11,7 +11,7 @@ This is a nightmarish superhuman crawl - player can move pretty fast this way, s
 ## Dodge
 Player can dodge enemy attacks by quickly dashing in direction chosen by player.
 
-# Basic abilities
+# Player abilities
 ## Push
 Doesnt do damage itself, but can push entities away - for example an enemy towards the barrel, or barrel towards the enemy. Basically works like kicking in games like Dark Messiah, Duke Nukem 3D, Noita - adds velocity impulse to an object in front of the player.
 
@@ -29,6 +29,7 @@ One shot devouring kill. Can be performed on [vulnerable](https://github.com/kaw
 _It's basically a contextual action, with loads of different contexts - perhaps it would be easier (less edge cases, animations, inputs etc) to allow devour only on grabbed enemies. But that's also not ideal, cos what if we want to grab enemy that's attacking us, but accidentally grab a crate or dying body next to it..._
 
 # Additional abilities
+
 
 
 
