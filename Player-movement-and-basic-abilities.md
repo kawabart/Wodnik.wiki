@@ -18,7 +18,7 @@ Player can grab the entity (enemy or a prop). Grabbed entity floats in front of 
 <img width="341" height="415" alt="image" src="https://github.com/user-attachments/assets/c9dbb615-7e90-4125-ada2-3d60e8951df0" /><img width="335" height="399" alt="image" src="https://github.com/user-attachments/assets/f01e6cce-1c9e-48e3-8a9e-e9cd7a5825e1" />
 
 ## Takedown
-One shot devouring kill. Can be performed on [vulnerable] (https://github.com/kawabart/Wodnik/wiki/Enemy-Behaviour#vulnerable-enemies) enemies.
+One shot devouring kill. Can be performed on [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy-Behaviour#vulnerable-enemies) enemies.
 ## Dodge
 
 
