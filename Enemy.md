@@ -1,11 +1,13 @@
 # Overview
 
+Enemies need advanced AI that supports states for both combat and stealth. They patrol map, search for player, chase and attack when noticed, communicate by allerting nearby agents and check player's last known position. Enemy states should be telegraphed and easily readable by the player. Their actions should be consistent enough so that player can sometimes exploit their behaviour. Enemies can also be stunned or thrown to the ground, which makes them easy target for the player.
+
 # Visuals and implementation
 Enemies are viewed from top down. 
 
-<img width="1087" height="541" alt="image" src="https://github.com/user-attachments/assets/9a7f7982-24f7-4753-8263-c2e8a8bcb11e" />
+<img width="681" height="387" alt="image" src="https://github.com/user-attachments/assets/288d90cb-c74f-40a6-ab1e-9832e35aa3e6" />
 
-They consist of 3 elements:
+They consist of 3 layers:
 
 Head: Can be rotated to apply look at, usually is in the centre on entity.
 
@@ -15,11 +17,7 @@ Legs: Rotated to the direction the entity is moving. Animation speed tied to mov
 
 Bodies on the ground need separate sprites.
 
-<img width="1170" height="541" alt="image" src="https://github.com/user-attachments/assets/cd3d48cf-3ddb-40e6-a725-f98a0a6f2a34" />
-
-
-
-
+<img width="834" height="387" alt="image" src="https://github.com/user-attachments/assets/9d30cb06-f2e4-4e9e-ba6c-ab31a659e7c1" />
 
 # Enemy AI
 ## Aggro states:
