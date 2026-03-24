@@ -1,4 +1,4 @@
-## [Basic player abilities](https://github.com/kawabart/Wodnik/wiki/Player-movement-and-basic-abilities)
+## [Movement and basic player abilities](https://github.com/kawabart/Wodnik/wiki/Player-movement-and-basic-abilities)
 Fast and responsive top-down movement designed to support both stealth and aggressive playstyles. The player can quickly change direction and reposition during combat. Movement precision is critical due to the glass cannon nature of the game. Some abilities/attacks might require snapping to target or auto-aim, so that they can be executed quickly and reliably by the player.
 
 Basic player interactions include grab, push and takedown.
