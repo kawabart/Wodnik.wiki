@@ -8,6 +8,8 @@ We can use **WSAD/left stick** to control player in any direction. Additionaly, 
 Player animations will use procedural animation/IK for a creepy spider-like crawl.
 
 This is a nightmarish superhuman crawl - player can move pretty fast this way, similar to a lizard or spider.
+## Dodge
+Player can dodge enemy attacks by quickly dashing in direction chosen by player.
 
 # Basic abilities
 ## Push
@@ -26,8 +28,7 @@ One shot devouring kill. Can be performed on [vulnerable](https://github.com/kaw
 
 _It's basically a contextual action, with loads of different contexts - perhaps it would be easier (less edge cases, animations, inputs etc) to allow devour only on grabbed enemies. But that's also not ideal, cos what if we want to grab enemy that's attacking us, but accidentally grab a crate or dying body next to it..._
 
-## Dodge
-Player can dodge enemy attacks by quickly dashing in direction chosen by player.
+# Additional abilities
 
 
 
