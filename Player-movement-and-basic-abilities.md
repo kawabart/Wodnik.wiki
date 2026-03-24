@@ -23,8 +23,15 @@ Player can grab the entity (prop or a [vulnerable](https://github.com/kawabart/W
 
 <img width="341" height="415" alt="image" src="https://github.com/user-attachments/assets/c9dbb615-7e90-4125-ada2-3d60e8951df0" /><img width="335" height="399" alt="image" src="https://github.com/user-attachments/assets/f01e6cce-1c9e-48e3-8a9e-e9cd7a5825e1" />
 
+Grab can be performed from water. Grabbed object is then destroyed/killed.
+
+Mechanicaly - theres a point in front of the player, that grabbed objects lerps to. Grabbed object should follow this points position and orientation, but with a slight delay and swaying motion.
+
 ## Devour/takedown
 One shot devouring kill. Can be performed on [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy-Behaviour#vulnerable-enemies) enemies.
+
+<img width="417" height="421" alt="image" src="https://github.com/user-attachments/assets/d7c3fdda-c154-4eb6-8657-f6866b072806" />
+
 
 _It's basically a contextual action, with loads of different contexts - perhaps it would be easier (less edge cases, animations, inputs etc) to allow devour only on grabbed enemies. But that's also not ideal, cos what if we want to grab enemy that's attacking us, but accidentally grab a crate or dying body next to it..._
 
