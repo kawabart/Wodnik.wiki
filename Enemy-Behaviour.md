@@ -29,6 +29,8 @@ Choses random point next to investigated location and quickly investigates it. R
 Follows player quickly if player is out of range.
 
 Visual: **!** over head
+### Blocking
+Enemy waits for their turn to attack, composed. Frontal attacks wont hurt them.
 ### Windup
 When all requirements to perform an attack are met. Enemy starts playing windup animation.
 ### Attack
