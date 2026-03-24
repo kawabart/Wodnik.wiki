@@ -22,7 +22,9 @@ Player animations will use procedural animation/IK for a creepy spider-like craw
 ## Push
 Doesnt do damage itself, but can push entities away - for example an enemy towards the barrel, or barrel towards the enemy. Basically works like kicking in games like Dark Messiah, Duke Nukem 3D, Noita - adds velocity impulse to an object in front of the player.
 
-Can be really powerfull while coupled with environment interactions - 
+<img width="365" height="259" alt="image" src="https://github.com/user-attachments/assets/6d4e400e-95e6-4a36-be03-8b71b7325f44" />
+
+Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable ground etc.
 ## Grab
 
 Applied with **right mouse button/left trigger**. Lasts as long as the button is held.
