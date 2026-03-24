@@ -25,20 +25,34 @@ Doesnt do damage itself, but can push entities away - for example an enemy towar
 <img width="365" height="259" alt="image" src="https://github.com/user-attachments/assets/6d4e400e-95e6-4a36-be03-8b71b7325f44" />
 
 Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable, marshy ground etc.
+
 <img width="848" height="848" alt="image" src="https://github.com/user-attachments/assets/93407b5d-6a82-42cc-8f67-3d8b6789d549" />
 <img width="775" height="398" alt="image" src="https://github.com/user-attachments/assets/02bdd94c-7d89-47d1-b020-96a1af7b13fa" />
 
 ## Leg pull
-From the distance, we can quickly catch someones leg and throw them to the ground
+From the distance, we can quickly catch someones leg and throw them to the ground. 
+
 <img width="815" height="347" alt="image" src="https://github.com/user-attachments/assets/98cd0869-31c3-4a5d-8d46-1c7b960494cb" />
 <img width="896" height="283" alt="image" src="https://github.com/user-attachments/assets/f25ce228-ad4d-44de-8d34-6f50df44aa0b" />
 
+If we won't let go of the button, it smoothly transitions into "Drag" ability.
+## Drag
+We can drag ragdoll like downed enemy - to hide them in bushes or drag to water.
+
+<img width="329" height="680" alt="image" src="https://github.com/user-attachments/assets/1fe88aef-5da9-426b-a52c-720835beea14" />
+
 ## Weapon steal
-We can take away enemies weapon and bring it to us.
+We can take away enemies weapon from a distance, and bring it to us.
+
 <img width="907" height="921" alt="image" src="https://github.com/user-attachments/assets/fde40edd-6309-4300-b01b-2fe7d6e715a8" />
 
+## Finisher
+We can finish off downed enemy 
+
+<img width="384" height="482" alt="image" src="https://github.com/user-attachments/assets/0a508dd4-d754-469f-b10e-44674fecf992" />
 
 # [Additional abilities](https://github.com/kawabart/Wodnik/wiki/Additional-player-abilities)
+
 
 
 
