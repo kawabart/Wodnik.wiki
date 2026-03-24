@@ -1,3 +1,24 @@
+# Visuals and implementation
+Enemies are viewed from top down. 
+
+<img width="1087" height="541" alt="image" src="https://github.com/user-attachments/assets/9a7f7982-24f7-4753-8263-c2e8a8bcb11e" />
+
+They consist of 3 elements:
+
+Head: Can be rotated to apply look at, usually is in the centre on entity.
+
+Body: Changes animation depending on state, like attack, defense etc.
+
+Legs: Rotated to the direction the entity is moving. Animation speed tied to movement speed.
+
+Bodies on the ground need separate sprites.
+
+<img width="1170" height="541" alt="image" src="https://github.com/user-attachments/assets/cd3d48cf-3ddb-40e6-a725-f98a0a6f2a34" />
+
+
+
+
+
 # Enemy AI
 ## Aggro states:
 ### Relaxed:
