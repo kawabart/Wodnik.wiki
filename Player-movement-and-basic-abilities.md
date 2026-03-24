@@ -19,7 +19,7 @@ Can be really powerfull while coupled with environment interactions -
 ## Grab
 
 Applied with **right mouse button/left trigger**. Lasts as long as the button is held.
-Player can grab the entity (prop or a [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy-Behaviour#vulnerable-enemies) enemy). Grabbed object is floating in front of player as if controlled by telekinesis. Grabbed entity can be thrown ("pushed" in direction), destroyed, carried in front of the player, used as the shield, or let go (object then falls to the ground in place).
+Player can grab the entity (prop or a [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy#vulnerability) enemy). Grabbed object is floating in front of player as if controlled by telekinesis. Grabbed entity can be thrown ("pushed" in direction), destroyed, carried in front of the player, used as the shield, or let go (object then falls to the ground in place).
 
 <img width="341" height="415" alt="image" src="https://github.com/user-attachments/assets/c9dbb615-7e90-4125-ada2-3d60e8951df0" /><img width="335" height="399" alt="image" src="https://github.com/user-attachments/assets/f01e6cce-1c9e-48e3-8a9e-e9cd7a5825e1" />
 
@@ -28,7 +28,7 @@ Grab can be performed from water. Grabbed object is then destroyed/killed.
 Mechanicaly - theres a point in front of the player, that grabbed objects lerps to. Grabbed object should follow this points position and orientation, but with a slight delay and swaying motion.
 
 ## Devour/takedown
-One shot devouring kill. Can be performed on [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy-Behaviour#vulnerable-enemies) enemies.
+One shot devouring kill. Can be performed on [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy#vulnerability) enemies.
 
 <img width="417" height="421" alt="image" src="https://github.com/user-attachments/assets/d7c3fdda-c154-4eb6-8657-f6866b072806" />
 
