@@ -23,7 +23,8 @@ _I think that there's something wrong with this image, our heroin shouldn't use 
 
 <img width="440" height="696" alt="image" src="https://github.com/user-attachments/assets/0f7d8966-7ff8-42a4-ab2e-9ad2fb17cee0" />
 
-
+## Quickthrow
+While standing over an item (like enemy weapon) we can quickly throw it in chosen direction.
 
 ## Dodge
 Player can dodge enemy attacks by quickly dashing in direction chosen by player.
