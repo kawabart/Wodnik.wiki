@@ -3,7 +3,17 @@
 Enemies need advanced AI that supports states for both combat and stealth. They patrol map, search for player, chase and attack when noticed, communicate by allerting nearby agents and check player's last known position. Enemy states should be telegraphed and easily readable by the player. Their actions should be consistent enough so that player can sometimes exploit their behaviour. Enemies can also be stunned or thrown to the ground, which makes them easy target for the player.
 
 <img width="698" height="451" alt="image" src="https://github.com/user-attachments/assets/c32edc87-7c50-411c-8e25-5d0661951d02" />
+# Enemy types
+At least two basic enemy types - weak peasant and armed guard. Both armed with long piercing weapons, like forks/spear. Armed enemies should be much harder to take down, blocking attacks etc.
 
+## Peasant
+Weakest enemy, can be taken down easily.
+## Guard
+Larger HP, can block some of our attacks.
+## Other types and questions
+_shield: should enemy carry only shield, or shield and another weapon simoultanously?_
+
+_ranged attacks: should everyone have it? Like guards in ac_
 # Visuals and implementation
 Enemies are viewed from top down. 
 
