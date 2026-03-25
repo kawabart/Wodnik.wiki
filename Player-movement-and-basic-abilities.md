@@ -32,7 +32,7 @@ Can be really powerfull while coupled with environmental interactions - like pus
 Controls: **left mouse button/west button** for default push 
 ## Aim
 We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to interactive elements like bodies on the ground, enemies, weapons on the ground etc.
-Each object has contextual action. For example, while targeting armed enemy, we can either pull his leg (**LMB/west button**) or take his weapon (**MMB/idk**). Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example throw object (*MMB*).
+Each object has contextual action. For example, while targeting armed enemy, we can either **pull his leg** (**LMB/west button**) or **take his weapon** (**MMB/idk**). Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example **throw object** (**MMB**).
 ## Leg pull
 From the distance, we can quickly catch someones leg and throw them to the ground. 
 
