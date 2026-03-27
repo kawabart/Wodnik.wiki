@@ -10,8 +10,8 @@ This is a game built as part of the 'projekty semestralne 2026' initiative by KN
 
  - Stylized graphics - enemies, items and surroundings expressed using simple shapes and exaggerated animations
  - Glass cannon - the player character is fragile with strong attacks
- - Juicy action - lots of blood, particle effects, screen shake
- - Interactivity - the player character can hide in bushes and water, throw things, destroy small objects
+ - Mixed gameplay options (action/stealth) - the player character can hide in bushes and water or fight head-on
+ - Interactivity - the player character can throw things, destroy small objects, drag enemies
 
 ### Platform
 The game should work on PC with a keyboard or a gamepad.
