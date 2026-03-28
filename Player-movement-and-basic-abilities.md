@@ -22,6 +22,10 @@ Player animations will use procedural animation/IK for a creepy spider-like craw
 ## Push to ground
 While close to the enemy, player can use *LMB* to push enemy to the ground (make them "Downed"). This doesnt hurt enemy in any way - just makes them lie on the ground for some time.
 
+Push is applied in the direction player coursor or pad aims. While pushing, player rotation changes to face that direction. 
+
+Push can apply small force to an object.
+
 <img width="227" height="130" alt="image" src="https://github.com/user-attachments/assets/82370f39-2f7b-4155-9d6c-d01b003aae9c" />
 
 ## Aim
