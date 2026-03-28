@@ -19,7 +19,8 @@ Player animations will use procedural animation/IK for a creepy spider-like craw
 <img width="32" height="63" alt="player_walk1" src="https://github.com/user-attachments/assets/56bf47c4-1bf7-4983-ad69-5b36fb87b41e" />
 
 # Player abilities
-
+## Push to ground
+While close to the enemy, player can use *LMB* to push enemy to the ground (make them "Downed"). This doesnt hurt enemy in any way - just makes them lie on the ground for some time.
 ## Aim
 We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to interactive elements like bodies on the ground, enemies, weapons on the ground etc. Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example **throw object** (**LMB**).
 ## Leg pull
