@@ -28,3 +28,22 @@ https://store.steampowered.com/app/274520/Darkwood/
 
 ### The Last of Us Part II
 [Gameplay](https://youtu.be/btmN-bWwv0A?t=208)
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/0606b8bb-75bf-4d9f-a73b-7d68573be4b4" />
+
+Key art - small girl hides in a forest from angry peasants with torches.
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/b1cca7d4-74bc-4903-bdd5-a857613f618b" />
+
+Early concept art - girl just wants to chill out by the water, but the soldiers are coming in trough the fog.
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/79b7bb26-f0b8-40dd-a479-43e8cdcab1d6" />
+
+Hiding in the bushes. Altough the graphics are very detailed, simple forms and silhouettes are clear and readable. Fog is used to simplify different planes.
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/97acb47c-0a6e-48b1-8404-1d0932ea0a1c" />
+
+Player crawling trough mud, hiding from oppresors. Again - detailed graphics, but clear shapes.
+
+
+
