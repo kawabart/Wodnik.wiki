@@ -16,7 +16,15 @@ More moody, horror like setting.
 https://store.steampowered.com/app/274520/Darkwood/
 
 ## Games with similar mood:
-###Shadow of the Tomb Raider
 
-<img width="640" height="360/3" alt="image" src="https://github.com/user-attachments/assets/f625c85f-a7eb-4706-9bbd-668c75315f45" />
+### Shadow of the Tomb Raider
+[Gameplay](https://www.youtube.com/watch?v=A_z7zo3Zyyk&t=192s)
 
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/f625c85f-a7eb-4706-9bbd-668c75315f45" />
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/03846acc-9d33-41b4-811e-7980e55977e1" />
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/82a5dfcc-e7a1-446e-a9e9-5a7c3c87e109" />
+
+### The Last of Us Part II
+[Gameplay](https://youtu.be/btmN-bWwv0A?t=208)
