@@ -23,14 +23,6 @@ Player attacks should be fast and lethal - especially those performed from steal
 
 While being noticed and entering combat should result in intense action, it should be possible to break the line of sight and return to stealth after that. Both combat and stealth should reward enviroment interaction. Enemy designs should reward creative, not frontal attacks (enemies using shields/forks, or armored). Player should be able to pick up props (and enemies) to use as shield, throw them, and finish enemies while they're on the ground.
 
-Enemy can be killed with one hit finisher or grabbed if at least one of the above is true:
-- enemy has no weapon
-- enemy is stunned
-- enemy is lying on the ground
-- player is behind enemy
-- enemy doesnt know where player is
-- enemy isn't in any of the alerted states
-
 Additional effects like particles and screenshakes should make attacks more impactful.
 
 ## [Enemies](https://github.com/kawabart/Wodnik/wiki/Enemy)
