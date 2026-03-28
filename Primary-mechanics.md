@@ -3,8 +3,20 @@ Fast and responsive top-down movement designed to support both stealth and aggre
 
 Basic player interactions include grab, push and takedown.
 
-## Controls
+## [Controls](https://github.com/kawabart/Wodnik/wiki/Player-movement-and-basic-abilities#controls)
 Basic twin-stick controls: keyboard or left stick for movement, and mouse or right stick for aiming.
+
+## Health
+Player has 2 hp by default.
+Enemy attacks and other hazards usually take 1 hp from us.
+
+If player has less than 1 hp, they die.
+
+If player is hurt (has less than one hp) theres visual feedback - red, blinking vignette, bleeding particles from player etc.
+
+Player can heal (+1 hp) by [finishing off](https://github.com/kawabart/Wodnik/wiki/Player-movement-and-basic-abilities#finisher) enemies on ground. 
+
+Health system should allow easy modification, like increasing max hp, for ballance or future player upgrades - but for now max hp is 2.
 
 ## Combat and Stealth
 Player attacks should be fast and lethal - especially those performed from stealth. Player can die fast in combat, so creativity and using the enviroment to ones advantage should be rewarded and reinforced. Emphasis on timing, positioning, and initiative.
