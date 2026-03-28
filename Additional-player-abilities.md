@@ -1,5 +1,8 @@
 List of additional player powers/abilities. TBD how they will be unlocked etc, and if theyll be implemented, and how limited their use will be.
-
+Do not implement - just some extra ideas.
+## Extended aim mechanics
+Each object has contextual action. For example, while targeting armed enemy, we can either **pull his leg** (**LMB/west button**) or **take his weapon** (**MMB/idk**).
+So we use RMB to start aiming, and need to click LMB or MMB to shoot hair at someone.
 ## Weapon steal
 We can take away enemies weapon from a distance, and bring it to us.
 
