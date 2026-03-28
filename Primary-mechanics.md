@@ -33,7 +33,7 @@ Enemy can be killed with one hit finisher or grabbed if at least one of the abov
 
 Additional effects like particles and screenshakes should make attacks more impactful.
 
-## Enemies
+## [Enemies](https://github.com/kawabart/Wodnik/wiki/Enemy)
 Enemies need advanced AI that supports states for both combat and stealth. They patrol map, search for player, chase and attack when noticed, communicate by allerting nearby agents and check player's last known position. Enemy states should be telegraphed and easily readable by the player. Their actions should be consistent enough so that player can sometimes exploit their behaviour.
 Enemies can also be stunned or thrown to the ground, which makes them easy target for the player.
 
