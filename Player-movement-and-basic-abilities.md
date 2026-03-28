@@ -19,17 +19,7 @@ Player animations will use procedural animation/IK for a creepy spider-like craw
 <img width="32" height="63" alt="player_walk1" src="https://github.com/user-attachments/assets/56bf47c4-1bf7-4983-ad69-5b36fb87b41e" />
 
 # Player abilities
-## Push
-Doesnt do damage itself, but can push entities away - for example an enemy towards the barrel, or barrel towards the enemy. Basically works like kicking in games like Dark Messiah, Duke Nukem 3D, Noita - adds velocity impulse to an object in front of the player.
 
-<img width="365" height="259" alt="image" src="https://github.com/user-attachments/assets/6d4e400e-95e6-4a36-be03-8b71b7325f44" />
-
-Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable, marshy ground etc.
-
-<img width="848" height="848" alt="image" src="https://github.com/user-attachments/assets/93407b5d-6a82-42cc-8f67-3d8b6789d549" />
-<img width="775" height="398" alt="image" src="https://github.com/user-attachments/assets/02bdd94c-7d89-47d1-b020-96a1af7b13fa" />
-
-Controls: **left mouse button/west button** for default push 
 ## Aim
 We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to interactive elements like bodies on the ground, enemies, weapons on the ground etc.
 Each object has contextual action. For example, while targeting armed enemy, we can either **pull his leg** (**LMB/west button**) or **take his weapon** (**MMB/idk**). Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example **throw object** (**MMB**).
@@ -44,11 +34,6 @@ If we won't let go of the button, it smoothly transitions into "Drag" ability.
 We can drag ragdoll like downed enemy - to hide them in bushes or drag to water.
 
 <img width="329" height="680" alt="image" src="https://github.com/user-attachments/assets/1fe88aef-5da9-426b-a52c-720835beea14" />
-
-## Weapon steal
-We can take away enemies weapon from a distance, and bring it to us.
-
-<img width="907" height="921" alt="image" src="https://github.com/user-attachments/assets/fde40edd-6309-4300-b01b-2fe7d6e715a8" />
 
 ## Finisher
 We can finish off downed enemy 
