@@ -21,8 +21,7 @@ Player animations will use procedural animation/IK for a creepy spider-like craw
 # Player abilities
 
 ## Aim
-We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to interactive elements like bodies on the ground, enemies, weapons on the ground etc.
-Each object has contextual action. For example, while targeting armed enemy, we can either **pull his leg** (**LMB/west button**) or **take his weapon** (**MMB/idk**). Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example **throw object** (**MMB**).
+We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to interactive elements like bodies on the ground, enemies, weapons on the ground etc. Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example **throw object** (**LMB**).
 ## Leg pull
 From the distance, we can quickly catch someones leg and throw them to the ground. 
 
