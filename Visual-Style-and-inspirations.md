@@ -1,6 +1,6 @@
 Stylized graphics - enemies, items and surroundings expressed using simple shapes, and exaggerated animations and contrasting lighting.
 
-<img width="831" height="443" alt="image" src="https://github.com/user-attachments/assets/382d3bc0-4855-4dc4-8a9a-5649c521b2ac" />
+<img width="750" height="401" alt="image" src="https://github.com/user-attachments/assets/382d3bc0-4855-4dc4-8a9a-5649c521b2ac" />
 
 Nymph is hiding among ferns.
 
