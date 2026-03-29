@@ -5,6 +5,7 @@ Stylized graphics - enemies, items and surroundings expressed using simple shape
 Top down games with juicy action and stylized graphics, that ooze style:
 ### Hotline Miami
 Fast paced gameplay and heavy stylized graphics. Loads of particles.
+
 ### Ape Out
 Heavy stylisation, simple shapes and dynamic gameplay.
 https://youtu.be/dH6hCAK24Ok
@@ -20,11 +21,21 @@ https://store.steampowered.com/app/274520/Darkwood/
 ### Shadow of the Tomb Raider
 [Gameplay](https://www.youtube.com/watch?v=A_z7zo3Zyyk&t=192s)
 
+<img width="654" height="256" alt="image" src="https://github.com/user-attachments/assets/9f0e219f-c040-4d0a-adbb-2dec78ef8659" />
+
+Very early concept arts/key arts for SotTR. Drawings are crude and simple, but the main idea of contrasting lighting and hiding in shadows is clear.
+
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/f625c85f-a7eb-4706-9bbd-668c75315f45" />
+
+Altough graphics are detailed, the use of fog and light makes for clear silhouettes and loads of contrast.
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/03846acc-9d33-41b4-811e-7980e55977e1" />
 
+Silhouette of main heroine is assymetric, making her look like a creature from horror movies.
+
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/82a5dfcc-e7a1-446e-a9e9-5a7c3c87e109" />
+
+Using mud and hiding in vegetation are core mechanics. Girl hides in dark forest from armed enemies.
 
 ### The Last of Us Part II
 [Gameplay](https://youtu.be/btmN-bWwv0A?t=208)
