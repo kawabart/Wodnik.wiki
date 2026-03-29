@@ -25,6 +25,10 @@ https://store.steampowered.com/app/274520/Darkwood/
 
 Very early concept arts/key arts for SotTR. Drawings are crude and simple, but the main idea of contrasting lighting and hiding in shadows is clear.
 
+<img width="637" height="358" alt="image" src="https://github.com/user-attachments/assets/6b348a1e-583e-4777-9c2f-7ce4dac94d90" />
+
+Final concept art of the game. Main heroine, dirty and lethal, hides among the vegetation and contrast lighting.
+
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/f625c85f-a7eb-4706-9bbd-668c75315f45" />
 
 Altough graphics are detailed, the use of fog and light makes for clear silhouettes and loads of contrast.
