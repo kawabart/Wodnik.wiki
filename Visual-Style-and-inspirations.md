@@ -1,4 +1,9 @@
-Stylized graphics - enemies, items and surroundings expressed using simple shapes and exaggerated animations.
+Stylized graphics - enemies, items and surroundings expressed using simple shapes, and exaggerated animations and contrasting lighting.
+
+<img width="831" height="443" alt="image" src="https://github.com/user-attachments/assets/382d3bc0-4855-4dc4-8a9a-5649c521b2ac" />
+
+Nymph is hiding among ferns.
+
 
 # Inspirations and examples from other games:
 ## Top down action game references:
