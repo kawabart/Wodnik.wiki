@@ -29,7 +29,7 @@ More moody, horror like setting.
 
 https://store.steampowered.com/app/274520/Darkwood/
 
-## Games with similar mood:
+## Games/other media with similar mood:
 
 ### Shadow of the Tomb Raider
 [Gameplay](https://www.youtube.com/watch?v=A_z7zo3Zyyk&t=192s)
@@ -73,5 +73,17 @@ Hiding in the bushes. Altough the graphics are very detailed, simple forms and s
 
 Player crawling trough mud, hiding from oppresors. Again - detailed graphics, but clear shapes.
 
+### Batman: The Animated Series
+Moody images with striking light/shadow contrasts and simplified, synthetic shaping.
+
+<img width="750" height="445" alt="image" src="https://github.com/user-attachments/assets/e64a99c6-3514-453f-a314-eb6355ca365e" />
+
+Backgrounds were famously drawn on black paper, giving the vibe of coming out of the shadows. Great use of silhouettes, gradients, patterns and negative space - somewhat similar to Ape Out.
+
+Similar to our game, main character was often portrayed as an epherall, demonic creature, lurking from the shadows.
+
+<img width="708" height="273" alt="image" src="https://github.com/user-attachments/assets/ae7f43ad-d72f-4d9f-a5a0-b25b33186035" />
+
+_Corporate needs you to find the difference between theese two pictures_
 
 
