@@ -58,9 +58,8 @@ The player navigates the map, fights with villagers (or avoids them) and complet
 
 [Secondary mechanics](https://github.com/kawabart/Wodnik/wiki/Secondary-mechanics)
 
-### Tutorials
-
-_TODO_
+### [Story and levels](https://github.com/kawabart/Wodnik/wiki/Story-and-levels)
+One of the Nymphs is kidnapped by people. We go to the rescue. We travel trough swamp, fishing village and finally a dungeon. Each zone is harder than the last, with more armed guards and less vegetation and bodiess of water that would work to our advantage.
 
 ### References
 
