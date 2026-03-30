@@ -1,0 +1,9 @@
+Combo
+Each hit, push, or grab of the enemy increases combo by one. Each combo increases resets combo timer, setting it to 10 seconds. If the timer reaches 0, combo resets to 0. If the player is damaged - combo resets to 0. Theres a combo meter on screen, showing how big is our current combo. There should be also some feedback regarding how much time till combo resets (progress bar or circle in the background that becomes smaller and smaller, etc). The bigger the combo, the more crazy the numbers should act (shake etc), each combo increase should also by accented by some juicy effects.
+
+Hairgrab ability range increases the bigger the combo gets.
+
+Flow state and special abilities
+When combo reaches amount of 8 or higher, player enters flow state. In flow states player damage and abilities are increased. Player also can use one of the special abbilities (TBA). When player can use a special ability, the combo counter should glow and behave even more crazy. After using special ability, player needs to increase combo counter by another 8 to be able to use special ability.
+
+Special abilities, that player could possibly use in flow state are listed [here](https://github.com/kawabart/Wodnik/wiki/Additional-player-abilities).
