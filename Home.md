@@ -17,8 +17,8 @@ This is a game built as part of the 'projekty semestralne 2026' initiative by KN
 The game should work on PC with a keyboard or a gamepad.
 
 ### Art style
-
-_TODO_
+Topdown view, 2.5D. Striking, moody visuals expressed using simple shapes, exaggerated animations and contrasting lighting.
+More info and references [here](https://github.com/kawabart/Wodnik/wiki/Visual-Style-and-inspirations).
 
 ### Technology
 
