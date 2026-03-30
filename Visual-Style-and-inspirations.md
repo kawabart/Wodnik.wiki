@@ -2,8 +2,9 @@ Stylized graphics - enemies, items and surroundings expressed using simple shape
 
 <img width="750" height="401" alt="image" src="https://github.com/user-attachments/assets/382d3bc0-4855-4dc4-8a9a-5649c521b2ac" />
 
-Nymph is hiding among ferns.
+Nymph, hiding among ferns.
 
+3D graphics using flat surfaces and contrast to create readable yet moody setting.
 
 # Inspirations and examples from other games:
 ## Top down action game references:
