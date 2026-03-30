@@ -16,8 +16,7 @@ Altough the game is famous for it's quick, action packed, violent gameplay, it's
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/a744ac68-0755-445b-bfb1-6a581708e918" />
 
 ### Ape Out
-Heavy stylisation, simple shapes and dynamic gameplay.
-[Trailer](https://youtu.be/dH6hCAK24Ok), depicting basic mechanics like grabbing and throwing enemies.
+[Trailer](https://youtu.be/dH6hCAK24Ok) depicting heavy stylisation using simple shapes, and dynamic gameplay, along with basic mechanics like grabbing and throwing enemies.
 
 <img width="750" height="422" alt="image" src="https://github.com/user-attachments/assets/3e2e74a7-f881-4b58-8ff6-fc80a8dd3c98" />
 
