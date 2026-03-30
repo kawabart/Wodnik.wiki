@@ -86,4 +86,12 @@ Similar to our game, main character was often portrayed as an epherall, demonic 
 
 _Corporate needs you to find the difference between theese two pictures_
 
+### Flow (2024 animation)
 
+Altought the environments seem pretty detailed, they use simplified geometry and shading for foliage, creating sythetic yet organic look of the forest.
+
+<img width="860" height="473" alt="image" src="https://github.com/user-attachments/assets/f12e36b6-acd4-4084-b3ca-d96fe90f4833" />
+
+<img width="860" height="475" alt="image" src="https://github.com/user-attachments/assets/e609e33f-534a-4740-8982-967547f9c24e" />
+
+<img width="860" height="475" alt="image" src="https://github.com/user-attachments/assets/f4f43464-208b-4f8a-bcdb-2bb564936a53" />
