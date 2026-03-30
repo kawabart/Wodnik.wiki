@@ -11,9 +11,17 @@ Top down games with juicy action and stylized graphics, that ooze style:
 ### Hotline Miami
 Fast paced gameplay and heavy stylized graphics. Loads of particles.
 
+Altough the game is famous for it's quick, action packed, violent gameplay, it's soft stealth mechanics are equally as important, to the point that the game is sometimes called "logic puzzle" disguised as mindless rampage. Player usually goes down with one hit, so they need to clear levels as quickly and as quiet as possible.
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/a744ac68-0755-445b-bfb1-6a581708e918" />
+
 ### Ape Out
 Heavy stylisation, simple shapes and dynamic gameplay.
-https://youtu.be/dH6hCAK24Ok
+[Trailer](https://youtu.be/dH6hCAK24Ok), depicting basic mechanics like grabbing and throwing enemies.
+
+<img width="750" height="422" alt="image" src="https://github.com/user-attachments/assets/3e2e74a7-f881-4b58-8ff6-fc80a8dd3c98" />
+
+3D elements and ocasional use of shadow make the action stand out even more, adding more diagonal lines and contrast to visuals.
 ### DarkWood
 More moody, horror like setting.
 
