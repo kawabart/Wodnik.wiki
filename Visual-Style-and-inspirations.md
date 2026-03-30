@@ -2,9 +2,28 @@ Stylized graphics - enemies, items and surroundings expressed using simple shape
 
 <img width="750" height="401" alt="image" src="https://github.com/user-attachments/assets/382d3bc0-4855-4dc4-8a9a-5649c521b2ac" />
 
-Nymph, hiding among ferns.
+Nymph, hiding among ferns. 3D graphics using flat surfaces and contrast to create readable yet moody setting.
 
-3D graphics using flat surfaces and contrast to create readable yet moody setting.
+# Main visual elements of environment:
+
+## Foliage
+Foliage is important from a gameplay standpoint - player is hiding in it. We need a way to make it readable and not to detailed.
+
+## Water
+Water is a flat surface, viewed from the top in our game. It's important to gameplay, as we can use it to hide or kill enemies by draging/throwing them in. It's also thematically connected to water/forest nymphs.
+
+Maybe it would be cool to render water as the reflection of the sky (night sky for example, with clouds bathed in the moonlight).
+
+<img width="860" height="475" alt="image" src="https://github.com/user-attachments/assets/f4f43464-208b-4f8a-bcdb-2bb564936a53" />
+
+Then reflective water can have ripples procedurally drown on it, which would make for a cool effect. 
+
+<img width="540" height="289" alt="image" src="https://i.pinimg.com/originals/41/bd/a2/41bda2e924214c43c166c28383c79455.gif" />
+
+_Ghost in the Shell, 1995_
+
+## Fishermen Village
+Full of buildings we can explore, with breakable walls.
 
 # Inspirations and examples from other games:
 ## Top down action game references:
@@ -94,4 +113,5 @@ Altought the environments seem pretty detailed, they use simplified geometry and
 
 <img width="860" height="475" alt="image" src="https://github.com/user-attachments/assets/e609e33f-534a-4740-8982-967547f9c24e" />
 
-<img width="860" height="475" alt="image" src="https://github.com/user-attachments/assets/f4f43464-208b-4f8a-bcdb-2bb564936a53" />
+
+
