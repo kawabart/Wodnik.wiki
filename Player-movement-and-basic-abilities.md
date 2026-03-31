@@ -28,15 +28,19 @@ Push can apply small force to an object.
 
 <img width="227" height="130" alt="image" src="https://github.com/user-attachments/assets/82370f39-2f7b-4155-9d6c-d01b003aae9c" />
 
-## Aim
+## Aim (and throw)
 We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to interactive elements like bodies on the ground, enemies, weapons on the ground etc. Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example **throw object** (**LMB**).
-## Leg pull
+
+## Grab
 From the distance, we can quickly catch someones leg and throw them to the ground. 
 
 <img width="815" height="347" alt="image" src="https://github.com/user-attachments/assets/98cd0869-31c3-4a5d-8d46-1c7b960494cb" />
 <img width="896" height="283" alt="image" src="https://github.com/user-attachments/assets/f25ce228-ad4d-44de-8d34-6f50df44aa0b" />
 
 If we won't let go of the button, it smoothly transitions into "Drag" ability.
+
+We can also aim at and drag small elements of the environment, like weapons dropped by enemies.
+
 ## Drag
 We can drag ragdoll like downed enemy - to hide them in bushes or drag to water.
 
