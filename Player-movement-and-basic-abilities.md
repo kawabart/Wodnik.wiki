@@ -42,9 +42,9 @@ If we won't let go of the button, it smoothly transitions into "Drag" ability.
 We can also aim at and drag small elements of the environment, like weapons dropped by enemies.
 
 ## Drag
-We can drag ragdoll like downed enemy - to hide them in bushes or drag to water.
+We can drag ragdoll-like downed enemy - to hide them in bushes or drag to water.
 
-<img width="600"  alt="image" src="https://github.com/user-attachments/assets/1fe88aef-5da9-426b-a52c-720835beea14" />
+<img width="350"  alt="image" src="https://github.com/user-attachments/assets/1fe88aef-5da9-426b-a52c-720835beea14" />
 
 ## Finisher
 We can finish off downed enemy 
