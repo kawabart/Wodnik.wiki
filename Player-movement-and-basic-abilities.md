@@ -26,7 +26,7 @@ Push is applied in the direction player coursor or pad aims. While pushing, play
 
 Push can apply small force to an object.
 
-<img width="227" height="130" alt="image" src="https://github.com/user-attachments/assets/82370f39-2f7b-4155-9d6c-d01b003aae9c" />
+<img width="227" src="https://github.com/user-attachments/assets/82370f39-2f7b-4155-9d6c-d01b003aae9c" />
 
 ## Aim (and throw)
 We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to interactive elements like bodies on the ground, enemies, weapons on the ground etc. Whe hold the body/weapon as long as Aim button is held. We can drop item/body by letting go of aim, or for example **throw object** (**LMB**).
@@ -34,8 +34,8 @@ We can aim with **right mouse button/left trigger (Hold)**. Aiming snaps to inte
 ## Grab
 From the distance, we can quickly catch someones leg and throw them to the ground. 
 
-<img width="815" height="347" alt="image" src="https://github.com/user-attachments/assets/98cd0869-31c3-4a5d-8d46-1c7b960494cb" />
-<img width="896" height="283" alt="image" src="https://github.com/user-attachments/assets/f25ce228-ad4d-44de-8d34-6f50df44aa0b" />
+<img width="600" src="https://github.com/user-attachments/assets/98cd0869-31c3-4a5d-8d46-1c7b960494cb" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/f25ce228-ad4d-44de-8d34-6f50df44aa0b" />
 
 If we won't let go of the button, it smoothly transitions into "Drag" ability.
 
@@ -44,12 +44,12 @@ We can also aim at and drag small elements of the environment, like weapons drop
 ## Drag
 We can drag ragdoll like downed enemy - to hide them in bushes or drag to water.
 
-<img width="329" height="680" alt="image" src="https://github.com/user-attachments/assets/1fe88aef-5da9-426b-a52c-720835beea14" />
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/1fe88aef-5da9-426b-a52c-720835beea14" />
 
 ## Finisher
 We can finish off downed enemy 
 
-<img width="384" height="482" alt="image" src="https://github.com/user-attachments/assets/0a508dd4-d754-469f-b10e-44674fecf992" />
+<img width="384"  alt="image" src="https://github.com/user-attachments/assets/0a508dd4-d754-469f-b10e-44674fecf992" />
 
 # [Additional abilities](https://github.com/kawabart/Wodnik/wiki/Additional-player-abilities)
 
