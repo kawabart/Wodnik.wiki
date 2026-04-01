@@ -115,13 +115,20 @@ Altought the environments seem pretty detailed, they use simplified geometry and
 
 ### Jibaro (2022 short)
 
-Link to [youtube](https://www.youtube.com/watch?v=hrRvFS1qIAQ).
+Short animation, part of Netflix' Love Death Robots series. Some water nymphs is killing off conquistadors in the jungle. Link to [youtube](https://www.youtube.com/watch?v=hrRvFS1qIAQ).
 
 <img width="600" src="https://github.com/user-attachments/assets/71ea700e-c3a4-41c9-86c2-5cd0d7ad03a9" />
 
-Short animation, part of Netflix' Love Death Robots series. Some water nymphs is killing off conquistadors in the jungle. Features heavily stylized, painted like models and textures, contrasted with hyperrealistic/videorealistic elements, like mo-captured character animations, camera being out of focus or using camera flash to light scenes.
+ Features heavily stylized, painted like models and textures, contrasted with hyperrealistic/videorealistic elements, like mo-captured character animations, camera being out of focus or using camera flash to light scenes.
 
+<img width="600" src="https://github.com/user-attachments/assets/dc873182-8790-4529-9c5c-c1e2f9178543" />
 
+In some static shots, the vegetation is only a rough sketch.
+
+<img width="600"  src="https://github.com/user-attachments/assets/6c740b87-8f63-40a7-b8d1-e33e5af4ec36" />
+
+Water nymph is all dressed in gold and jewelery, using both greed and sexuality to lure soldiers into water.
+_Do we want to have some mechanics with luring/tempting enemies? Other than "throw a bottle to distract them"._
 
 
 
