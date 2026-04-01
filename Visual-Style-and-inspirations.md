@@ -115,10 +115,14 @@ Altought the environments seem pretty detailed, they use simplified geometry and
 
 ### Jibaro (2022 short)
 
-Short animation, part of Netflix' Love Death Robots series. Some water nymphs is killing off conquistadors in the jungle. Features heavily stylized, painted like models and textures, contrasted with hyperrealistic/videorealistic elements, camera being out of focus or using camera flash to light scenes.
-
-<img width="625" height="313" alt="image" src="https://github.com/user-attachments/assets/71ea700e-c3a4-41c9-86c2-5cd0d7ad03a9" />
-
-
 Link to [youtube](https://www.youtube.com/watch?v=hrRvFS1qIAQ).
+
+<img style="max-width: 100%; height: auto;" src="https://github.com/user-attachments/assets/71ea700e-c3a4-41c9-86c2-5cd0d7ad03a9" />
+
+Short animation, part of Netflix' Love Death Robots series. Some water nymphs is killing off conquistadors in the jungle. Features heavily stylized, painted like models and textures, contrasted with hyperrealistic/videorealistic elements, like mo-captured character animations, camera being out of focus or using camera flash to light scenes.
+
+
+
+
+
 
