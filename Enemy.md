@@ -1,7 +1,8 @@
 # Overview
 
 Enemies need advanced AI that supports states for both combat and stealth. They patrol map, search for player, chase and attack when noticed, communicate by allerting nearby agents and check player's last known position. Enemy states should be telegraphed and easily readable by the player. Their actions should be consistent enough so that player can sometimes exploit their behaviour. Enemies can also be stunned or thrown to the ground, which makes them easy target for the player.
-<img width="698" height="451" alt="image" src="https://github.com/user-attachments/assets/c32edc87-7c50-411c-8e25-5d0661951d02" />
+
+<img width="600" src="https://github.com/user-attachments/assets/c32edc87-7c50-411c-8e25-5d0661951d02" />
 
 # Enemy types
 At least two basic enemy types - weak peasant and armed guard. Both armed with long piercing weapons, like forks/spear. Armed enemies should be much harder to take down, blocking attacks etc.
@@ -19,7 +20,7 @@ _ranged attacks: should everyone have it? Like guards in ac_
 # Visuals and implementation
 Enemies are viewed from top down. 
 
-<img width="681" height="387" alt="image" src="https://github.com/user-attachments/assets/288d90cb-c74f-40a6-ab1e-9832e35aa3e6" />
+<img width="600" src="https://github.com/user-attachments/assets/288d90cb-c74f-40a6-ab1e-9832e35aa3e6" />
 
 They consist of 3 layers:
 
@@ -31,7 +32,7 @@ Legs: Rotated to the direction the entity is moving. Animation speed tied to mov
 
 Bodies on the ground need separate sprites.
 
-<img width="834" height="387" alt="image" src="https://github.com/user-attachments/assets/9d30cb06-f2e4-4e9e-ba6c-ab31a659e7c1" />
+<img width="600" src="https://github.com/user-attachments/assets/9d30cb06-f2e4-4e9e-ba6c-ab31a659e7c1" />
 
 # Enemy AI
 ## Aggro states:
