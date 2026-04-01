@@ -1,0 +1,1 @@
+Miejsce na zbiór pomysłów gameplayowych - jak wykorzystać istniejące mechaniki w ciekawy sposób. Np korytarz, łucznik i skrzynka.
