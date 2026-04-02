@@ -14,12 +14,12 @@ For final showcase we'll probably have examples of forest and maybe village.
 
 _Examples drawn by Bartok:_
 
-## Island _(example 1)_
+## Island (example 1)
 <img width="600"  src="https://github.com/user-attachments/assets/2fa0e86c-360d-48c8-b9f2-df133dfb031d" />
 
 A small island, sourrounded by shallow water that we can hide in, with two buildings.
 
-## Archer and the box _(example 2)_
+## Archer and the box (example 2)
 
 <img width="300" src="https://github.com/user-attachments/assets/75999bf1-4af8-4329-a6ee-12ecabdf1c14" />
 
