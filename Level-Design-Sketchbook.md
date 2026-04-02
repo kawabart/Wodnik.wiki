@@ -1,4 +1,6 @@
-A place for collecting gameplay ideas—how to use existing mechanics in interesting ways. We have basically 3 biomes; **forest** (most open, with loads of water and vegetation to hide in), **village** (more populated, with less vegetation, some water and loads of wooden, destroyable structures like barrels or houses), **castle** (more rigid, stone structure, with little to no vegetation or water). 
+A place for collecting gameplay ideas—how to use existing mechanics in interesting ways. 
+
+We have basically 3 biomes; **forest** (most open, with loads of water and vegetation to hide in), **village** (more populated, with less vegetation, some water and loads of wooden, destroyable structures like barrels or houses), **castle** (more rigid, stone structure, with little to no vegetation or water). For final showcase we'll probably have examples of forest and maybe village.
 
 Examples drawn by Bartok:
 
