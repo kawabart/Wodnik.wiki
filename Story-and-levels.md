@@ -13,11 +13,17 @@ We're in the forest, collecting fern flowers for our girl. This serves as a tuto
 ### Act I - Swamp
 We're crossing the marshy forest at night, full of peasents with torches and forks, hunting for us. No man made structures - just foliage and swamps, that we can use to our advantage. 
 
+Enemies: mainly peasants with torches and forks.
+
 ### Act II - Fishermen Village
 We're looking for our girl in a village by the lake. There's a reasonable amount of water and foliage that works to our advantage, but also more armed guards and other people that can spot us. We can explore rooms and houses. Significant portion of the levels is man made, from wood. Many wooden structures are breakable.
 
+Enemies: mainly peasants, some armed guards
+
 ### Act III - Dungeon/prison tower/castle
-Most of the level is man made, from stone. Very little foliage or water, heavily armed enemies.
+Most of the level is man made, from stone. Rigid structures. Very little foliage or water.
+
+Enemies: heavily armed guards.
 
 ### Epilogue
 TBD, but I'd say all ends well.
