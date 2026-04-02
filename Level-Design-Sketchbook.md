@@ -1,6 +1,6 @@
-A place for collecting gameplay ideas—how to use existing mechanics in interesting ways. 
+A place for collecting gameplay ideas - how to use existing mechanics in interesting ways. 
 
-We have basically 3 biomes:
+We have basically 3 biomes, also described [here](https://github.com/kawabart/Wodnik/wiki/Story-and-levels#story-structure):
 
 **forest** (most open, with loads of water and vegetation to hide in)
 
