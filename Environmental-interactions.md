@@ -18,6 +18,13 @@ We need something to balance that, here are some ideas:
 ## Immovable objects
 ### Bushes 
 They hide player. Player becomes invisible unless enemies stumble on them. Perhaps they can be burned down or otherwise destroyed by enemies? Would be cool if enemies could probe them with their forks.
-### Trees 
-Just Impassable barriers.
+### Wooden walls
+Can be destroyed by throwing something heavy or an explosion. Walls of buildings in the village.
+### Trees, giant rocks, stone walls
+Just impassable barriers.
+
+## Movable objects
+### Barrels, crates etc
+Concealing elements, that can be moved, pushed at enemies, or used as shield against enemy projectiles or sight.
+### Weapons and other small props
 
