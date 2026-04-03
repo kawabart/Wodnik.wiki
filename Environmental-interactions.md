@@ -27,6 +27,6 @@ Just impassable barriers.
 ### Barrels, crates etc
 Concealing elements, that can be moved, pushed at enemies, or used as shield against enemy projectiles or sight. Easy to destroy. Maybe can be grabbed, maybe thrown - but only in fury mode.
 ### Weapons and other small props
-Enemy weapons, like spears and forks. Also small elements of the enviro, like stones or logs (if needed). Can be grabbed and thrown.
+Enemy weapons, like spears and forks. Also small elements of the enviro, like stones or logs (if needed). Can be grabbed and thrown. Usually destroyed on contact with enemy or ground.
 
 
