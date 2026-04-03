@@ -11,6 +11,8 @@ At least two basic enemy types - weak peasant and armed guard. Both armed with l
 Weakest enemy, can be taken down easily.
 ## Knight
 Larger HP, can block some of our attacks.
+## Archer
+As weak as peasant, but has ranged attacks.
 ## Lantern
 Has no weapon, just the torch in hands. Can't attack player. Usually follows other enemies, casting light around. Flees and alerts others upon contact with player. When killed, he drops the torch, and it casts light until is destroyed (player can use it like any other weapon - throw it at enemy or drown in water).
 ## Other types and questions
