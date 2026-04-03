@@ -25,6 +25,8 @@ Just impassable barriers.
 
 ## Movable objects
 ### Barrels, crates etc
-Concealing elements, that can be moved, pushed at enemies, or used as shield against enemy projectiles or sight.
+Concealing elements, that can be moved, pushed at enemies, or used as shield against enemy projectiles or sight. Easy to destroy.
 ### Weapons and other small props
+Enemy weapons, like spears and forks. Also small elements of the enviro, like stones or logs (if needed).
+
 
