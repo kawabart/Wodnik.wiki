@@ -11,4 +11,13 @@ We need something to balance that, here are some ideas:
 * Water makes player invisible when they're still, but makes noise and lingering waves when player moves. Fast movement alerts enemies.
 * Enemy downed in water is downed for longer, but is loud, splashing water and shouting.
 * Enemies can probe water - throw rocks inside. Riples around the rock make player visible if they're near. Also if by chance they hit player, they also loose one hp.
+* Dragging enemy to water makes noise. 
+* Enemies are more suspicious if they're near water - they can't be easily dragged into, unless they turn their back to us. _this seems to be the best idea - as in I know how to do it easily, and it adds something valuable to gameplay_
+* Maybe the shadows work the other way - you're visible in shadows in water (cause there's no strong reflection to conceal you)
+
+## Immovable objects
+### Bushes 
+They hide player. Player becomes invisible unless enemies stumble on them. Perhaps they can be burned down or otherwise destroyed by enemies? Would be cool if enemies could probe them with their forks.
+### Trees 
+Just Impassable barriers.
 
