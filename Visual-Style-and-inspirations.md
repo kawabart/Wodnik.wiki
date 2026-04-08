@@ -147,4 +147,8 @@ While they both have classic, humanoid shape, they're often (especially Tarzan) 
 
 <img width="600"  src="https://github.com/user-attachments/assets/445a98ee-8148-47cb-85ba-0c53694936dc" />
 
-Both movies have slightly different way of portraying wilderness - with tarzan's more chaotic, organic vines and branches and multilayered parallaxes, and Pocahontas' more stoic, ballanced compositions, full of vertical and horizontal lines and gradients.
+Both movies have slightly different way of portraying wilderness - with tarzan's more chaotic, organic vines and branches and multilayered parallaxes , with camera going all over the place, and Pocahontas' more stoic, ballanced compositions, full of easily identifiable diagonal, vertical and horizontal lines, gradients and camera movements.
+
+
+![1775654663194522954260095657843](https://github.com/user-attachments/assets/728b8c3e-f52c-4106-8e93-4b15e4c29810)
+
