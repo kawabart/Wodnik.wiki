@@ -12,7 +12,7 @@ Enemy attacks and other hazards usually take 1 hp from us.
 
 If player has less than 1 hp, they die.
 
-If player is hurt (has less than one hp) theres visual feedback - red, blinking vignette, bleeding particles from player etc.
+If player is hurt (has less than full hp) theres visual feedback - red, blinking vignette, bleeding particles from player etc.
 
 Player can heal (+1 hp) by [finishing off](https://github.com/kawabart/Wodnik/wiki/Player-movement-and-basic-abilities#finisher) enemies on ground. 
 
