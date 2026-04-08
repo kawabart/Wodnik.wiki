@@ -135,11 +135,10 @@ _Do we want to have some mechanics with luring/tempting enemies? Other than "thr
 
 They both know the forest and are portrayed stalking people from the culture that is alien to them.
 
-While they both have classic, humanoid shape, they're often (especially Tarzan) portrayed moving in a strange, organic way.
-
 <img width="600"  src="https://github.com/user-attachments/assets/13826418-3e79-4281-a430-c82248b5d54f" />
 
+While they both have classic, humanoid shape, they're often (especially Tarzan) portrayed moving in a strange, organic way.
 
-![17756524383446733464470174756459](https://github.com/user-attachments/assets/cf084bb0-ff97-48ad-8430-c4e14431d204)
+<img width="600"  src="https://github.com/user-attachments/assets/cf084bb0-ff97-48ad-8430-c4e14431d204" />
 
-They both have slightly different way of portraying wilderness - with tarzan's more chaotic, organic vines and branches and multilayered parallaxes, and Pocahontas' more stoic, ballanced compositions, full of vertical and horizontal lines and gradients.
+Both movies have slightly different way of portraying wilderness - with tarzan's more chaotic, organic vines and branches and multilayered parallaxes, and Pocahontas' more stoic, ballanced compositions, full of vertical and horizontal lines and gradients.
