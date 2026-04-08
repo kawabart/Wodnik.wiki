@@ -128,8 +128,18 @@ In some static shots, the vegetation is only a rough sketch.
 <img width="600"  src="https://github.com/user-attachments/assets/6c740b87-8f63-40a7-b8d1-e33e5af4ec36" />
 
 Water nymph is all dressed in gold and jewelery, using both greed and sexuality to lure soldiers into water.
+
 _Do we want to have some mechanics with luring/tempting enemies? Other than "throw a bottle to distract them"._
 
+### Disney Tarzan and Pocahontas
+
+They both know the forest and are portrayed stalking people from the culture that is alien to them.
+
+While they both have classic, humanoid shape, they're often (especially Tarzan) portrayed moving in a strange, organic way.
+
+![17756522676766240401248471203333](https://github.com/user-attachments/assets/13826418-3e79-4281-a430-c82248b5d54f)
 
 
+![17756524383446733464470174756459](https://github.com/user-attachments/assets/cf084bb0-ff97-48ad-8430-c4e14431d204)
 
+They both have slightly different way of portraying wilderness - with tarzan's more chaotic, organic vines and branches and multilayered parallaxes, and Pocahontas' more stoic, ballanced compositions, full of vertical and horizontal lines and gradients.
