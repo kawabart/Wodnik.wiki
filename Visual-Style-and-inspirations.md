@@ -137,7 +137,7 @@ They both know the forest and are portrayed stalking people from the culture tha
 
 While they both have classic, humanoid shape, they're often (especially Tarzan) portrayed moving in a strange, organic way.
 
-![17756522676766240401248471203333](https://github.com/user-attachments/assets/13826418-3e79-4281-a430-c82248b5d54f)
+<img width="600"  src="https://github.com/user-attachments/assets/13826418-3e79-4281-a430-c82248b5d54f" />
 
 
 ![17756524383446733464470174756459](https://github.com/user-attachments/assets/cf084bb0-ff97-48ad-8430-c4e14431d204)
