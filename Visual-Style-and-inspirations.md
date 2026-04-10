@@ -159,3 +159,5 @@ Both movies have slightly different way of portraying wilderness - with tarzan's
 ### Star Wars: Clone Wars (scene in the forest)
 Deep in the jungle, female force user is quietly dismantling a regiment of troops. She's using force, not magickal hair, but other than that the vibe is pretty similar - soldiers get silently pulled into deep bushes or water, or thrown against the trees. Video [here](https://youtu.be/g6-yclEOgR4?t=3188).
 
+<img width="300" src="https://github.com/user-attachments/assets/217aca62-0489-4ea2-800c-db48586374f8" />
+
