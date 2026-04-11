@@ -22,19 +22,7 @@ _ranged attacks: should everyone have it? Like guards in ac_
 # Visuals and implementation
 Enemies are viewed from top down. 
 
-<img width="600" src="https://github.com/user-attachments/assets/288d90cb-c74f-40a6-ab1e-9832e35aa3e6" />
-
-They consist of 3 layers:
-
-Head: Can be rotated to apply look at, usually is in the centre on entity.
-
-Body: Changes animation depending on state, like attack, defense etc.
-
-Legs: Rotated to the direction the entity is moving. Animation speed tied to movement speed.
-
-Bodies on the ground need separate sprites.
-
-<img width="600" src="https://github.com/user-attachments/assets/9d30cb06-f2e4-4e9e-ba6c-ab31a659e7c1" />
+Their animations change based on if they're agitated or not. Their hand animation changes based on whatever weapon/tool theyre holding.
 
 # Enemy AI
 ## Aggro states:
