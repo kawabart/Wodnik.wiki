@@ -8,9 +8,9 @@ We can use **WSAD/left stick** to control player in any direction. Additionaly, 
 
 Player is able to move in any direction (altought on a keyboard its limited to 8 directions by hardware inputs) on a 2D plane. Theres no jumping, climbing, or any other mechanic that would change player's Y value - altough visually he might look like he's lower when for example he's swimming under water. Collisions with environment should block player from walking trough level boundries and other elements of blockout - but there shouldnt be any friction, player should move smoothly along the lines of collision.
 
-This is a nightmarish superhuman crawl - player can move pretty fast this way, similar to a lizard or spider.
+This is a nightmarish superhuman crawl - player can move pretty fast this way, similar to a lizard or a spider.
 
-Different terrain types affect player movement speed. While in water, character moves even faster.
+Different terrain types can affect player movement speed.
 
 ## Visuals
 Player animations will use procedural animation/IK for a creepy spider-like crawl - for now the images can be used. Animation speed should be connected to player speed.
