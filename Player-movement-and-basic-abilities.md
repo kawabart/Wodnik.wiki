@@ -19,8 +19,13 @@ Player animations will use procedural animation/IK for a creepy spider-like craw
 <img width="32" height="63" alt="player_walk1" src="https://github.com/user-attachments/assets/56bf47c4-1bf7-4983-ad69-5b36fb87b41e" />
 
 # Player abilities
-## Push to ground
-While close to the enemy, player can use *LMB* to push enemy to the ground (make them "Downed"). This doesnt hurt enemy in any way - just makes them lie on the ground for some time.
+## Push
+
+Player can use *LMB* to push. Doesnt do damage itself, but can push entities away - for example an enemy towards the barrel, or barrel towards the enemy. Basically works like kicking in games like Dark Messiah, Duke Nukem 3D, Noita - adds velocity impulse to an object in front of the player.
+
+Pushing enemies makes them downed if they're [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy#vulnerability).
+
+Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable, marshy ground etc.
 
 Push is applied in the direction player coursor or pad aims. While pushing, player rotation changes to face that direction. 
 
