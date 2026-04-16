@@ -42,12 +42,24 @@ If we won't let go of the button, it smoothly transitions into "Drag" ability.
 We can also aim at and drag small elements of the environment, like weapons dropped by enemies.
 
 ## Drag
-We can drag ragdoll-like downed enemy - to hide them in bushes or drag to water.
+We can drag ragdoll-like downed enemy - to hide them in bushes or drag to water. Similarly we can drag other medium to small dynamic objects, like crates, stones, tools and weapons.
 
 <img width="350"  alt="image" src="https://github.com/user-attachments/assets/1fe88aef-5da9-426b-a52c-720835beea14" />
 
+## Push
+Doesnt do damage itself, but can push entities away - for example an enemy towards the barrel, or barrel towards the enemy. Basically works like kicking in games like Dark Messiah, Duke Nukem 3D, Noita - adds velocity impulse to an object in front of the player.
+
+<img width="600" src="https://github.com/user-attachments/assets/6d4e400e-95e6-4a36-be03-8b71b7325f44" />
+
+Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable, marshy ground etc.
+
+<img width="600" src="https://github.com/user-attachments/assets/93407b5d-6a82-42cc-8f67-3d8b6789d549" />
+<img width="600" src="https://github.com/user-attachments/assets/02bdd94c-7d89-47d1-b020-96a1af7b13fa" />
+
+Controls: **left mouse button/west button** for default push 
+
 ## Finisher
-We can finish off downed enemy 
+We can finish off downed enemy. This lasts about a second, during which we're vulnerable to attacks.
 
 <img width="384"  alt="image" src="https://github.com/user-attachments/assets/0a508dd4-d754-469f-b10e-44674fecf992" />
 
