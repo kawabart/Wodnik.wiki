@@ -8,6 +8,17 @@ We can take away enemies weapon from a distance, and bring it to us.
 
 <img width="600" src="https://github.com/user-attachments/assets/fde40edd-6309-4300-b01b-2fe7d6e715a8" />
 
+## Push extendended
+Doesnt do damage itself, but can push entities away - for example an enemy towards the barrel, or barrel towards the enemy. Basically works like kicking in games like Dark Messiah, Duke Nukem 3D, Noita - adds velocity impulse to an object in front of the player.
+
+<img width="600" src="https://github.com/user-attachments/assets/6d4e400e-95e6-4a36-be03-8b71b7325f44" />
+
+Can be really powerfull while coupled with environmental interactions - like pushing an enemy to water, on spikes, other enemy, unstable, marshy ground etc.
+
+<img width="600" src="https://github.com/user-attachments/assets/93407b5d-6a82-42cc-8f67-3d8b6789d549" />
+<img width="600" src="https://github.com/user-attachments/assets/02bdd94c-7d89-47d1-b020-96a1af7b13fa" />
+
+Controls: **left mouse button/west button** for default push 
 ## Devour/takedown
 One shot devouring kill. Can be performed on [vulnerable](https://github.com/kawabart/Wodnik/wiki/Enemy#vulnerability) enemies.
 
