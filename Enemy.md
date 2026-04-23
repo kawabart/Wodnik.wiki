@@ -24,6 +24,11 @@ Enemies are viewed from top down.
 
 Their animations change based on if they're agitated or not. Their hand animation changes based on whatever weapon/tool theyre holding.
 
+# Enemy Attack
+Basic enemy attack is just this piercing motion - with windup lasting less then half a second.
+Range is about 1 in game units. Game draws a capsule for 1 frame during attack, connecting 2 points on a weapon - for example handle and the tip of the blade, so the range can vary between weapons.
+<img width="600"  src="https://github.com/user-attachments/assets/bd0137ee-448f-418a-9f9d-c4f439451d82" />
+
 # Enemy AI
 ## Aggro states:
 ### Relaxed:
