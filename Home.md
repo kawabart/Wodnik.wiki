@@ -1,5 +1,4 @@
-# Wodnik 
-*(working title)*
+# Nymphē: The Hairy-tale
 
 Play as a mystical creature living in a swamp. The villagers kidnapped your love interest and they won't let her go alive. Slay these f*ckers, save your girl, wreck the village.
 
