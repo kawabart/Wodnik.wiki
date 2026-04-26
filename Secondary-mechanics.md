@@ -19,3 +19,4 @@ If we're killing people:
 * perhaps some traps, like snares, appear
 * random bushes are burned down
 * more NPCs are armed and vigilant
+* NPCs should comment randomly on your actions and their consequences
