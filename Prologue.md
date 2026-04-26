@@ -31,7 +31,7 @@ _About the villain: maybe we don't need the villain. Or if we do - maybe we don'
 
 _I've no idea how to make those cutscenes tastefully and cheaply. Im open to suggestions. Like - the scene with the boar, from topdown, I think it's worth it. But other stuff... Like even If those are just static images with narration, im not sure how to do it._
 
-# List of special assets needed:
+# Special assets needed:
 * Boar model, rigged
 * Boar animations
   * running hurt
