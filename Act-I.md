@@ -1,5 +1,3 @@
-# Act I - Forest
-
 ## Synopsis:
 After the events of thee [[prologue]], we're crossing the forest, following the carriages that took our loved one away.
 ___
