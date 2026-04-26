@@ -12,7 +12,7 @@ As the player tries to approach the animal, it get's up and runs away trough the
 
 After running away, the boar lays down in a more secluded place, surounded by bushes, water and shadows. This is a stealth tutorial. Player needs to get to the boar unnoticed. If boar notices the player, it gets up and runs into the next, similarly secluded place, and player needs to try again. If the player manages to get to the boar unnoticed, they need to use the 'takedown' button. This makes player character jump onto the boar, freeing it from the trap. 
 
-List of special assets needed:
+# List of special assets needed:
 * Boar model, rigged
 * Boar animations
   * running hurt
