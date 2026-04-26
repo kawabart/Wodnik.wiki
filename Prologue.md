@@ -40,3 +40,4 @@ _I've no idea how to make those cutscenes tastefully and cheaply. Im open to sug
   * lying hurt
   * standing up healed
 * Player freeing boar from trap (unless we use default takedown animation)
+* Some slides or whatever will be used to tell the story
