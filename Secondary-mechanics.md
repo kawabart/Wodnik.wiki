@@ -18,4 +18,4 @@ If we're killing people:
 * more armed guards spawn across the levels
 * perhaps some traps, like snares, appear
 * random bushes are burned down
-* more enemies are armed and vigilant
+* more NPCs are armed and vigilant
