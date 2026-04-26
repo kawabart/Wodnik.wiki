@@ -20,3 +20,8 @@ If we're killing people:
 * random bushes are burned down
 * more NPCs are armed and vigilant
 * NPCs should comment randomly on your actions and their consequences
+
+We can trace two values:
+- how deadly player is (how many npcs were left alive)
+- how stealthy player is (if npcs even know or believe nymph exists and is coming for them)
+And tweak the world state and npc dialogs based on them.
