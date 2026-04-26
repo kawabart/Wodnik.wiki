@@ -29,6 +29,8 @@ _About the boar: the boar can also die, so that we just wake up alone in scene 4
 
 _About the villain: maybe we don't need the villain. Or if we do - maybe we don't need to follow the ableist trope of villains having a disfigured face._
 
+_I've no idea how to make those cutscenes tastefully and cheaply. Im open to suggestions. Like - the scene with the boar, from topdown, I think it's worth it. But other stuff... Like even If those are just static images with narration, im not sure how to do it. 
+
 # List of special assets needed:
 * Boar model, rigged
 * Boar animations
