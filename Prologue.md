@@ -1,8 +1,6 @@
 ## Synopsis:
 _We learn basic mechanics in the forest, following a wounded bore to help it. This is the deluxe version - feel free to cut it down when needed._
-
-# Prologue:
-
+___
 ## Scene 1
 We're in the forest. We find blood on the ground, and we follow the trail.
 On the way, we learn basic mechanics. Each small sequence requires using one basic mechanic from us - **dragging**, **pushing** and **throwing objects**.
