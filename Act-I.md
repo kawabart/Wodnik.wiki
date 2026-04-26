@@ -1,7 +1,7 @@
 # Act I - Forest
 
 ## Synopsis:
-After the events of thee [[prologue]], we're crossing the forest, on the trail of the carriages that took our loved one away.
+After the events of thee [[prologue]], we're crossing the forest, following the carriages that took our loved one away.
 ___
 ## Scene: Marsh
 Moody showdown with the peasants, similar to TestSceneForVisuals - loads of trees, water, bushes, perhaps some fog, full moon. Some peasants were left behind to find and kill us. We need to get trough the forest, along the trail of tires on the road. This can be one level or a few smaller ones. It's up to us how many ppl we kill on the way.
