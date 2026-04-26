@@ -1,0 +1,2 @@
+# Synopsis:
+We follow the trails of the carriage that took our loved one away.
