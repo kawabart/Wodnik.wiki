@@ -2,7 +2,7 @@ Stylized graphics - enemies, items and surroundings expressed using simple shape
 
 <img width="600" src="https://github.com/user-attachments/assets/382d3bc0-4855-4dc4-8a9a-5649c521b2ac" />
 
-Nymph, hiding among ferns. 3D graphics using flat surfaces and contrast to create readable yet moody setting.
+_Nymph, hiding among ferns. 3D graphics using flat surfaces and contrast to create readable yet moody setting._
 
 # Main visual elements of environment:
 
