@@ -1,5 +1,7 @@
-# Synopsis:
+## Synopsis:
 _We learn basic mechanics in the forest, following a wounded bore to help it. This is the deluxe version - feel free to cut it down when needed._
+
+# Prologue:
 
 ## Scene 1
 We're in the forest. We find blood on the ground, and we follow the trail.
