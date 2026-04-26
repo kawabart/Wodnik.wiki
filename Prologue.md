@@ -23,7 +23,7 @@ Now, player needs to get back home. This can be gameplay - if we feel like havin
 > It's then when player meets one of the main villains of the game, Reeve Biezpraw. He comments on our looks, that noone would buy such an ugly animal. He raises his sword to kill us. Then, among the ruckus, the boar bursts into the scene, straight at Biezpraw. The prince gets knocked away, screaming in pain, with a huge, gushing wound from the boars tusk across his face. In the chaos, you get knocked out, perhaps part of the ceiling of the burrow falls down and covers you...
 
 ## Scene 4
-> **Cutscene**: You wake up in the middle of your ruined house, as the boars wet snout touches your face gently. The soldiers left, with your caged loved one. Act I starts.
+> **Cutscene**: You wake up in the middle of your ruined house, as the boars wet snout touches your face gently. The soldiers left, with your caged loved one. [[Act I]] starts.
 ___
 ## _Notes:_
 _About the boar: the boar can also die, so that we just wake up alone in scene 4, next to the boars body. But then let's not make it a parent._
