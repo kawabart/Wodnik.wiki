@@ -19,7 +19,7 @@ Player needs to use all the types of cover to get to the animal. The boar someti
 Now, player needs to get back home. This can be gameplay - if we feel like having more tutorials or whatever.
 
 ## Scene 3
-> **Cutscene**: Nymph arrives at their burrow in the tree, but something is not right. The appartment is empty and messy, like if there was a fight. Suddenly, the soldiers grab you. You notice your GF, in the cage, already loaded onto a carriage. 
+> **Cutscene**: Nymph arrives at their burrow in the tree, but something is not right. The appartment is empty and messy, like if there was a fight. Suddenly, the soldiers grab you. You notice your GF, in the cage, already loaded onto a carriage. There are soldiers and armed peasants all around.
 > It's then when player meets one of the main villains of the game, Reeve Biezpraw. He comments on our looks, that noone would buy such an ugly animal. He raises his sword to kill us. Then, among the ruckus, the boar bursts into the scene, straight at Biezpraw. The prince gets knocked away, screaming in pain, with a huge, gushing wound from the boars tusk across his face. In the chaos, you get knocked out, perhaps part of the ceiling of the burrow falls down and covers you...
 
 ## Scene 4
