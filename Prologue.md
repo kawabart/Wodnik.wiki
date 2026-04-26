@@ -8,7 +8,7 @@ On the way, we learn basic mechanics. Each small sequence requires using one bas
 ## Scene 2
 We reach a downed animal - a bore, lying in the middle of the meadow. The bore is alive, just injured and tired, lying on the ground with an arrow sticking from it's side. Or, more like some kind of primitive snare attached to his leg. As the player tries to approach the animal, it get's up and runs away trough the bushes, scared and panicked. 
 
- > _This is a strange behaviour to our nymph, cos usually other wild animals are pretty chill with her. But the player doesn't have to know any of that at this point, including the intentions of the nymph._
+_This is a strange behaviour to our nymph, cos usually other wild animals are pretty chill with her. But the player doesn't have to know any of that at this point, including the intentions of the nymph._
 
 After running away, the boar lays down in a more secluded place, surounded by bushes, water and shadows. This is a stealth tutorial. Player needs to get to the boar unnoticed. If boar notices the player, it gets up and runs into the next, similarly secluded place, and player needs to try again. 
 
