@@ -10,3 +10,12 @@ Special abilities, that player could possibly use in flow state are listed [here
 
 # Hiding in shadows
 Works just like hiding in water or bushes - is rather binary. Works with both primary sources of light (like moonlight or sun) and secondary, more dynamic ones, like torches that can be put out by player or carried by the enemies.
+
+# Reputation
+Our killrate affects the level design and AI of the enemies. 
+
+If we're killing people:
+* more armed guards spawn across the levels
+* perhaps some traps, like snares, appear
+* random bushes are burned down
+* more enemies are armed and vigilant
