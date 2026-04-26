@@ -1,4 +1,4 @@
-# Prologue
+## Synopsis:
 _We learn basic mechanics in the forest, following a wounded bore to help it. This is the deluxe version - feel free to cut it down when needed._
 
 ## Scene 1
