@@ -24,7 +24,8 @@ Now, player needs to get back home. This can be gameplay - if we feel like havin
 
 ## Scene 4
 > **Cutscene**: You wake up in the middle of your ruined house, as the boars wet snout touches your face gently. The soldiers left, with your caged loved one. Act I starts.
-
+___
+## _Notes:_
 _About the boar: the boar can also die, so that we just wake up alone in scene 4, next to the boars body. But then let's not make it a parent._
 
 _About the villain: maybe we don't need the villain. Or if we do - maybe we don't need to follow the ableist trope of villains having a disfigured face._
