@@ -14,16 +14,16 @@ After running away, the boar lays down in a more secluded place, surounded by bu
 
 Player needs to use all the types of cover to get to the animal. The boar sometimes raises it's head - thats when the player needs to remain hidden. When the boar lies down it's head, player has a small window to close the distance while uncovered. If the player manages to get to the boar unnoticed, they need to use the 'takedown' button. This makes player character jump onto the boar, freeing it from the trap. 
 
-> Cutscene: The nymph looks at the snare with disgust. The boar relaxes, get's up, perhaps makes some thanking gesture towards the player (pokes with it's snout or whatever. From the nearby bushes emerges a small group of piglets, surrounding the player and their mother with curiosity. The boar gets up and walks away, with piglets following it. _...or whatever we'll have time and resources for, I guess..._
+> **Cutscene**: The nymph looks at the snare with disgust. The boar relaxes, get's up, perhaps makes some thanking gesture towards the player (pokes with it's snout or whatever. From the nearby bushes emerges a small group of piglets, surrounding the player and their mother with curiosity. The boar gets up and walks away, with piglets following it. _...or whatever we'll have time and resources for, I guess..._
 
 Now, player needs to get back home. This can be gameplay - if we feel like having more tutorials or whatever.
 
 ## Scene 3
-Cutscene: Nymph arrives at their burrow in the tree, but something is not right. The appartment is empty and messy, like if there was a fight. Suddenly, the soldiers grab you. You notice your GF, in the cage, already loaded onto a carriage. 
-It's then when player meets the main villain, prince Biezpraw. He comments on our looks, that noone would buy such an ugly animal. He raises his sword to kill us. Then, among the ruckus, the boar bursts into the scene, straight at Biezpraw. The prince gets knocked away, screaming in pain, with a huge, gushing wound from the boars tusk across his face. In the chaos, you get knocked out, perhaps part of the ceiling of the burrow falls down and covers you...
+> **Cutscene**: Nymph arrives at their burrow in the tree, but something is not right. The appartment is empty and messy, like if there was a fight. Suddenly, the soldiers grab you. You notice your GF, in the cage, already loaded onto a carriage. 
+> It's then when player meets the main villain, prince Biezpraw. He comments on our looks, that noone would buy such an ugly animal. He raises his sword to kill us. Then, among the ruckus, the boar bursts into the scene, straight at Biezpraw. The prince gets knocked away, screaming in pain, with a huge, gushing wound from the boars tusk across his face. In the chaos, you get knocked out, perhaps part of the ceiling of the burrow falls down and covers you...
 
 ## Scene 4
-You wake up in the middle of your ruined house, as the boars wet snout touches your face gently. The soldiers left, with your caged loved one. Act I starts.
+> You wake up in the middle of your ruined house, as the boars wet snout touches your face gently. The soldiers left, with your caged loved one. Act I starts.
 
 
 # List of special assets needed:
