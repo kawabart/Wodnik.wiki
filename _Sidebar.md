@@ -1,11 +1,5 @@
 ### Dokumentacja
 * [[Home]]
-* **Story**
-  * [[Story and levels]]
-  * [[Prologue]]
-  * [[Act I]]
-  * [[Act II]]
-  * [[Act III]]
 * **Gameplay**
   * [[Primary mechanics]]
   * [[Player movement and basic abilities]]
@@ -17,3 +11,10 @@
 * **Visuals**
   * [[Visual Style and inspirations]]
   * [[Concept art]]
+
+* **Story**
+  * [[Story and levels]]
+  * [[Prologue]]
+  * [[Act I]]
+  * [[Act II]]
+  * [[Act III]]
