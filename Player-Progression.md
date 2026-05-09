@@ -16,6 +16,8 @@ Would be cool if we could combine powers - by for example making flower crowns w
 
 <img height="200" src="https://github.com/user-attachments/assets/4bfae9f5-70f5-4dd5-9f1f-349c5f23ac15" />
 <img height="200" src="https://github.com/user-attachments/assets/d0751420-424b-4f24-8303-ea1655274ad7" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/7c17a629-701e-47ed-9750-5d3df38551e5" />
+
 
 ## Skrzyp polny (Equisetum arvense) - Increase hair range
 
