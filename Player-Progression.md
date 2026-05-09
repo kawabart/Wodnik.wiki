@@ -44,3 +44,4 @@ Enemies will never wake up after being incapacitated.
 ### Make enemies more likely to be afraid
 ### Harder push..?
 ### Koniczyna - something to do with luck..?
+### Something making enemies less hostile, or giving us more good karma - maybe some flower that is just pretty, like classic nymph.
