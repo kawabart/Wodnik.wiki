@@ -1,5 +1,9 @@
 Progression is built on collecting flowers - to reward exploration. Active flowers are visible, worn in players hair, or perhaps as a flower crown.
 
+They can work sort of like masks from hotline miami - we choose them before each mission, each giving us a little perk/ twist to the mechanics.
+
+Would be cool if we could combine powers - by for example making flower crowns with 3 different flowers, and having all 3 perks active.
+
 # Flowers and their effects:
 
 ## Krwawnik (Achillea) - Increase max HP
@@ -32,3 +36,9 @@ Enemies will never wake up after being incapacitated.
 <img height="200" src="https://github.com/user-attachments/assets/20bf01fe-1d04-4588-86a0-c3cbc844b941" />
 <img height="200"  height="587" alt="image" src="https://github.com/user-attachments/assets/d433f26a-a769-4f5e-983b-0942b33c065f" />
 
+# Other ideas/mechanics to explore:
+
+### Make player harder to spot - some greenery in hair
+### Make enemies more likely to be afraid
+### Harder push..?
+### Koniczyna - something to do with luck..?
