@@ -15,6 +15,10 @@ Progression is built on collecting flowers - to reward exploration. Active flowe
 
 ## Skrzyp polny (Equisetum arvense) - Increase hair range
 
+<img  height="200" alt="image" src="https://github.com/user-attachments/assets/c2451ebd-5aa0-4820-886d-5ddccc42d49c" />
+<img  height="200"  src="https://github.com/user-attachments/assets/e43dbe83-52f8-482c-8b16-ed9544d651c9" />
+
+
 ## Łopian (Arctium) - Increase hair grip
 Enemies won't get up while held with hair or are stunned momentarly
 
